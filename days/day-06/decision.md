@@ -1,12 +1,24 @@
-# Decision: what we will solve for Meridian Mutual
+# Decision: What We Will Solve for Meridian Mutual
 
-Write this for the COO. Short and plain. Every number comes from your queries.
+**1. The business problem, in one sentence:**
 
-1. **The business problem, in one sentence:**
-2. **Today (the baseline, from the log):**
-   - A claim without missing documents (query 4) takes ____ minutes in total, of which ____ minutes are work and ____ minutes are waiting.
-   - The longest wait on such a claim is before ____ (about ____ minutes). Ignore Document check here: its average is pulled up by the missing-documents loop (query 5).
-   - ____ of 200 claims went round the missing-documents loop, and took about ____ hours each.
-   - The supervisor signed ____ claims of Rs 1 lakh or less, which the procedure says do not need a supervisor.
-3. **The new process (to-be), in 3 to 5 lines:** which steps we delete, which become plain code, where AI helps, and where a person decides.
-4. **How we will know it worked:** the one number we will measure again after the change.
+Meridian Mutual's claims process loses too much time to waiting, repeated data entry, missing-document follow-ups, and unnecessary supervisor approvals.
+
+**2. Today (the baseline, from the log):**
+
+- A claim without missing documents takes **193 minutes** in total, of which **77 minutes** are work and **116 minutes** are waiting.
+- The longest wait on such a claim is before **Sent back by supervisor** (about **46.2 minutes**). Ignore Document check here because its average is pulled up by the missing-documents loop.
+- **44 of 200 claims** went round the missing-documents loop and took about **64.5 hours each**.
+- The supervisor signed **166 claims** of Rs 1 lakh or less, which the procedure says do not need a supervisor.
+
+**3. The new process (to-be):**
+
+- Remove unnecessary data re-entry by carrying claim information forward between steps.
+- Use plain code to check required documents, policy rules, claim amounts, and whether supervisor approval is required.
+- Use AI to help read and summarize claim documents and identify relevant information for handlers.
+- Keep people responsible for reviewing exceptions and making the final claim decision.
+- Keep supervisor approval for claims above Rs 1 lakh, as required by the procedure.
+
+**4. How we will know it worked:**
+
+Measure the **average total processing time for claims without missing documents** again. The current baseline is **193 minutes**; the best-case estimate after the proposed changes is **111 minutes** (42% faster).
